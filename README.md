@@ -1,5 +1,7 @@
 # MMU — Modular Memory Unit
 
+[![CI](https://github.com/NithishKannanM/MMU-hybrid-retrieval-RAG/actions/workflows/ci.yml/badge.svg)](https://github.com/NithishKannanM/MMU-hybrid-retrieval-RAG/actions/workflows/ci.yml)
+
 A hybrid-retrieval RAG framework, benchmarked on legal/compliance documents.
 
 BGE-M3 → FAISS `IndexFlatIP` + BM25Okapi → Reciprocal Rank Fusion → grounded generation,
