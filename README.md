@@ -1,6 +1,6 @@
 # MMU — Modular Memory Unit
 
-[![CI](https://github.com/NithishKannanM/MMU-hybrid-retrieval-RAG/actions/workflows/ci.yml/badge.svg)](https://github.com/NithishKannanM/MMU-hybrid-retrieval-RAG/actions/workflows/ci.yml)
+[![CI](https://github.com/NithishKannanM/MMU-hybrid-retrieval-RAG/workflows/CI/badge.svg)](https://github.com/NithishKannanM/MMU-hybrid-retrieval-RAG/actions/workflows/ci.yml)
 
 A hybrid-retrieval RAG framework, benchmarked on legal/compliance documents.
 
